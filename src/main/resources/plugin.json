@@ -2,12 +2,12 @@
   "id": "patchouli_plugin",
   "weight": 20,
   "supportedversions": [
-    202600344621
+    2026003
   ],
   "javaplugin": "net.nerdypuzzle.patchouli.Launcher",
   "info": {
     "name": "Patchouli Plugin",
-    "version": "1.2",
+    "version": "1.2.1",
     "description": "Allows for the creation of optional guidebooks through patchouli",
     "author": "NerdyPuzzle"
   }
